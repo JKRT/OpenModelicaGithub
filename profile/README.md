@@ -7,7 +7,7 @@
 
 OpenModelica is available under the [AGPLv3](https://www.gnu.org/licenses/agpl-3.0.html) and under the [OSMC Public License](https://openmodelica.org/osmc-pl/osmc-pl-1.8.txt).
 
-[![Run in the browser](https://img.shields.io/badge/Run_in_the_browser-23afe5?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik03IDR2MTZsMTMtOHoiLz48L3N2Zz4=)](https://playground.openmodelica.org/)
+[![Run in the browser](https://img.shields.io/badge/Run_in_the_browser-23afe5?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik03IDR2MTZsMTMtOHoiLz48L3N2Zz4=)](https://playground.openmodelica.org/latest/)
 [![Download](https://img.shields.io/badge/Download-23afe5?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xMSAzaDJ2MTAuMTdsMy41OS0zLjU4TDE4IDExbC02IDYtNi02IDEuNDEtMS40MUwxMSAxMy4xN3pNNSAxOWgxNHYySDV6Ii8+PC9zdmc+)](https://openmodelica.org/download/)
 [![User documentation](https://img.shields.io/badge/User_documentation-23afe5?style=for-the-badge&logo=readthedocs&logoColor=white)](https://openmodelica.org/doc/OpenModelicaUsersGuide/latest/)
 [![Discussions](https://img.shields.io/badge/Discussions-23afe5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/OpenModelica/OpenModelica/discussions)
